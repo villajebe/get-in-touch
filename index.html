@@ -1231,6 +1231,26 @@ section.block{padding-block:84px 0}
 /* approach step icons */
 .step .ico2{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--mustard);margin-bottom:14px}
 .step .ico2 svg{width:22px;height:22px}
+/* mobile tightening */
+.sec-head{margin-bottom:26px}
+@media (max-width:700px){
+  section.block{padding-block:56px 0}
+  .sec-head{margin-bottom:20px}
+  .sec-head{display:block}
+  .sec-head .side{margin:10px 0 0;max-width:none;font-size:15px}
+  .steps{gap:10px}
+  .step{display:grid;grid-template-columns:44px 1fr;column-gap:14px;row-gap:2px;align-items:start;padding:18px 18px 20px;border-radius:16px}
+  .step .ico2{grid-row:1 / span 2;margin:0}
+  .step h3{align-self:center;font-size:16px;min-height:44px;display:flex;align-items:center}
+  .step p{grid-column:2;font-size:14.5px;line-height:1.5;margin:0}
+  .docs{gap:10px}
+  .doc{padding:20px;gap:12px}
+  .doc .access{padding:12px;gap:10px;flex-direction:column;align-items:flex-start}
+  .doc .access p{font-size:13.5px;line-height:1.45}
+  .doc .access .mini{width:100%;justify-content:center;text-align:center}
+}
+.doc .access .lock{display:block}
+.doc .access .lock svg{display:inline-block;vertical-align:-1px;margin-right:6px}
 </style>
 </head>
 <body>
@@ -1342,14 +1362,6 @@ section.block{padding-block:84px 0}
         </div>
       </div>
 
-      <div class="filters" role="group" aria-label="Filter research">
-        <button type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
-        <button type="button" id="f-pub" data-f="pub" aria-pressed="false">Publication</button>
-        <button type="button" id="f-paper" data-f="paper" aria-pressed="false">Policy paper</button>
-        <button type="button" id="f-brief" data-f="brief" aria-pressed="false">Policy brief</button>
-        <button type="button" id="f-data" data-f="data" aria-pressed="false">Data tool</button>
-      </div>
-
       <div class="docs">
         <!-- KOMPAS -->
         <article class="doc feature" data-type="pub">
@@ -1403,13 +1415,6 @@ section.block{padding-block:84px 0}
           <h2>Moments from <em>the field.</em></h2>
         </div>
         <p class="side">Field visits, workshops and mentoring sessions across the IKN area. Swipe, use the arrows, or tap a photo on either side.</p>
-      </div>
-      <div class="filters" role="group" aria-label="Filter photos">
-        <button type="button" id="g-all" data-g="all" aria-pressed="true">All</button>
-        <button type="button" id="g-eco" data-g="eco" aria-pressed="false">Ecoprint workshop</button>
-        <button type="button" id="g-batik" data-g="batik" aria-pressed="false">Batik motif program</button>
-        <button type="button" id="g-kumpul" data-g="kumpul" aria-pressed="false">KUMPUL 2025</button>
-        <button type="button" id="g-field" data-g="field" aria-pressed="false">Field visits</button>
       </div>
       <div class="g-wrap" id="gallery-stage" tabindex="0" aria-roledescription="carousel" aria-label="Field photos">
         <div class="g-flow" id="g-flow">
