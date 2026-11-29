@@ -1254,6 +1254,13 @@ section.block{padding-block:84px 0}
 /* smaller research descriptions */
 .doc .sum{font-size:14px;line-height:1.55}
 @media (max-width:700px){.doc .sum{font-size:13px;line-height:1.5}.doc h3{font-size:18px}}
+/* what I learned: compact quote card */
+.learn{padding:20px 22px 22px;font-size:clamp(16px,1.7vw,19px);line-height:1.55;font-weight:500;letter-spacing:-.005em;border-radius:20px}
+.learn::before{content:"";position:static;display:block;width:34px;height:34px;margin-bottom:14px;border-radius:50%;background:var(--mustard) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M7.2 17.5c-1.900 0-3.200-1.400-3.200-3.400 0-3.600 2.200-6.200 5.200-7.100l.5 1.300c-1.800.8-2.900 2.200-3 3.700.3-.2.700-.3 1.100-.3 1.400 0 2.400 1 2.400 2.400s-1.200 3.400-3 3.400zm9.100 0c-1.900 0-3.200-1.400-3.200-3.400 0-3.600 2.200-6.200 5.200-7.100l.5 1.300c-1.800.8-2.900 2.200-3 3.700.3-.2.700-.3 1.100-.3 1.400 0 2.400 1 2.400 2.400s-1.200 3.400-3 3.400z'/%3E%3C/svg%3E") center/18px 18px no-repeat;font-size:0}
+@media (max-width:700px){.learn{padding:18px 18px 20px;font-size:15.5px;line-height:1.55}.learn::before{width:30px;height:30px;margin-bottom:12px;background-size:16px 16px}}
+.learn p{line-height:1.45!important;margin:0!important;font-size:inherit!important;color:inherit!important}
+.learn::before{background-size:22px 22px}
+@media (max-width:700px){.learn p{line-height:1.45!important}.learn::before{background-size:20px 20px}}
 </style>
 </head>
 <body>
