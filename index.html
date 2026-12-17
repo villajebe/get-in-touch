@@ -290,6 +290,8 @@ section.block{padding-block:96px 0}
 
 /* writing */
 .posts{border-top:1px solid var(--line)}
+.posts{max-height:min(560px,70vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--ember) transparent;padding-right:6px}
+.posts::-webkit-scrollbar{width:6px}.posts::-webkit-scrollbar-thumb{background:var(--ember);border-radius:6px}.posts::-webkit-scrollbar-track{background:transparent}
 .post{display:grid;grid-template-columns:185px 1fr auto;gap:24px;align-items:center;padding:24px 4px;border-bottom:1px solid var(--line);text-decoration:none}
 .post .d{color:var(--muted)}
 .post h3{font-size:clamp(18px,1.8vw,21px)}
@@ -1480,6 +1482,11 @@ section.block{padding-block:84px 0}
         <p class="side">Essays on Medium about the people, crafts and debates around Nusantara. Views are my own.</p>
       </div>
       <div class="posts">
+        <a class="post" href="https://medium.com/@villajebe/far-from-the-core-close-to-the-sea-e5d6e0092f58" target="_blank" rel="noopener">
+          <span class="mono d">Dec 17, 2026 · 5 min</span>
+          <div><h3>Far From the Core, Close to the Sea</h3><p>Notes from a fish processing training in Muara Jawa, and what it means to start from what people already have.</p></div>
+          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
+        </a>
         <a class="post" href="https://medium.com/@villajebe/something-that-stays-what-a-bread-training-taught-me-about-empowerment-b1adab2112be" target="_blank" rel="noopener">
           <span class="mono d">Dec 2026</span>
           <div><h3>Something That Stays: What a Bread Training Taught Me About Empowerment</h3><p>What a bread and cake training taught me about empowerment, and what stays with people after the workshop ends.</p></div>
