@@ -30,7 +30,7 @@ const OLD={programs:'work',gallery:'photos',approach:'about'};
 const route=()=>{const h=location.hash.slice(1),k=OLD[h]||h;
   tab(keys.includes(k)?k:'work');
   if(h==='contact'&&!$('#sheet').open)sheet('contact');
-  if(/^case-(batik|ecoprint|kumpul|bread)$/.test(h)&&!$('#'+h).open)open($('#'+h))};
+  if(/^case-(batik|ecoprint|kumpul|bread|fish)$/.test(h)&&!$('#'+h).open)open($('#'+h))};
 addEventListener('hashchange',route);route();
 
 /* ---------- one click handler, since content is cloned ---------- */
